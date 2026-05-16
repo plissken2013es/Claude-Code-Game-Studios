@@ -1032,6 +1032,13 @@ agents:
     last_spec_result: ""
     category: engine
 
+  # Engine Specialists — Phaser
+  - name: phaser-specialist
+    spec: CCGS Skill Testing Framework/agents/engine/phaser/phaser-specialist.md
+    last_spec: ""
+    last_spec_result: ""
+    category: engine
+
   # Operations
   - name: devops-engineer
     spec: CCGS Skill Testing Framework/agents/operations/devops-engineer.md
